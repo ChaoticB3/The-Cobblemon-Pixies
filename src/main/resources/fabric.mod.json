@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "cmpixies",
+	"version": "0.1",
+	"name": "The Cobblemon Pixies",
+	"description": "This mod Adds Battlecats to Cobblemon!",
+	"authors": [
+		"LazyMemeMaster, Chaotic, Max, Frosty"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "MIT",
+	"icon": "assets/cmpixies/temp_icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+          "com.cmpixies.mod.TheCobblemonPixies"
+		],
+		"fabric-datagen": [
+          "com.cmpixies.mod.TheCobblemonPixiesDataGenerator"
+		],
+      "client": [
+        "com.cmpixies.mod.TheCobblemonPixiesClient"
+      ]
+	},
+	"mixins": [
+      "cmpixies.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

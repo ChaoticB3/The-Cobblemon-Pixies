@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.cmpixies.mod.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+      "CmPixiesMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
