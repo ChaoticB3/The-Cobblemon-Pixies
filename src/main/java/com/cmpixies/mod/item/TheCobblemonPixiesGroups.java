@@ -12,7 +12,7 @@ import net.minecraft.util.Identifier;
 
 // Creative Menu Item Group Tab
 public class TheCobblemonPixiesGroups {
-    public static final ItemGroup CCS3_ITEMS_GROUP = Registry.register(Registries.ITEM_GROUP,
+    public static final ItemGroup CMPIXIES_ITEM_GROUP = Registry.register(Registries.ITEM_GROUP,
             Identifier.of(TheCobblemonPixies.MOD_ID, "cmp_items"),
             FabricItemGroup.builder().icon(() -> new ItemStack(TheCobblemonPixiesItems.DARK_CAT_EYE))
                     .displayName(Text.translatable("itemgroup.cmpixies.cmp_items"))
