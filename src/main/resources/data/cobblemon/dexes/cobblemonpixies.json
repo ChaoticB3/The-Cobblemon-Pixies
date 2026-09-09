@@ -1,0 +1,8 @@
+{
+  "type": "cobblemon:simple_pokedex_def",
+  "id": "cobblemon:cobblemonpixies",
+  "sortOrder": 12,
+  "entries": [
+    "cobblemon:bora"
+  ]
+}

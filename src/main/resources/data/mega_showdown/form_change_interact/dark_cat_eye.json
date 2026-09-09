@@ -1,0 +1,21 @@
+{
+  "pokemons": ["Bora"],
+  "effect": "mega_showdown:darmanitan_galar_zen",
+  "aspect_conditions": {
+    "apply": {
+      "aspect": {
+        "blacklist_aspects": [
+          ["ultra_form"]
+        ]
+      },
+      "aspects": ["ultra_form=true"]
+    },
+    "revert": {
+      "aspect": {
+        "required_aspects": [["ultra_form"]]
+      },
+      "aspects": ["ultra_form=false"]
+    }
+  },
+  "consume": 0
+}

@@ -1,0 +1,15 @@
+{
+  "id": "cobblemon:bora",
+  "speciesId": "cobblemon:bora",
+  "displayAspects": [],
+  "conditionAspects": [],
+  "forms": [
+    {
+      "displayForm": "Normal",
+      "unlockForms": [
+        "Normal"
+      ]
+    }
+  ],
+  "variations": []
+}

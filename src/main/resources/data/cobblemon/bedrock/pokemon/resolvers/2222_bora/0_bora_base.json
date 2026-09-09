@@ -1,0 +1,51 @@
+{
+  "species": "cobblemon:bora",
+  "order": 0,
+  "variation": [
+    {
+      "aspects": [],
+      "model": "cobblemon:bora.geo",
+      "poser": "cobblemon:bora",
+      "texture": "cobblemon:textures/pokemon/cobblemonpixies/2222_bora/bora.png",
+      "layers": [
+        {
+          "name": "flame",
+          "texture": {
+            "frames": [
+              "cobblemon:textures/pokemon/cobblemonpixies/2222_bora/bora_flame1",
+              "cobblemon:textures/pokemon/cobblemonpixies/2222_bora/bora_flame2",
+              "cobblemon:textures/pokemon/cobblemonpixies/2222_bora/bora_flame3",
+              "cobblemon:textures/pokemon/cobblemonpixies/2222_bora/bora_flame4"
+            ],
+            "fps": 10,
+            "loop": true
+          },
+          "emissive": true,
+          "translucent": true
+        }
+      ]
+    },
+   // For Shiny Variant (that we don't have rn)
+   // {
+   //   "aspects": ["shiny"],
+   //   "texture": "cobblemon:textures/pokemon/2222_bora/bora_shiny.png",
+   //   "layers": [
+   //     {
+   //       "name": "flame",
+   //       "texture": {
+   //         "frames": [
+   //           "cobblemon:textures/pokemon/cobblemonpixies/2222_bora/bora_flame1",
+   //           "cobblemon:textures/pokemon/cobblemonpixies/2222_bora/bora_flame2",
+   //           "cobblemon:textures/pokemon/cobblemonpixies/2222_bora/bora_flame3",
+   //           "cobblemon:textures/pokemon/cobblemonpixies/2222_bora/bora_flame4"
+   //         ],
+   //         "fps": 10,
+   //         "loop": true
+   //       },
+   //       "emissive": true,
+   //       "translucent": true
+   //     }
+      ]
+    }
+//  ]
+// }

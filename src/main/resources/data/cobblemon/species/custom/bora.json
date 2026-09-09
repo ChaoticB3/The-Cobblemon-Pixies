@@ -1,0 +1,125 @@
+{
+  "implemented": true,
+  "name": "bora",
+  "nationalPokedexNumber": 2222,
+  "labels": [
+    "custom"
+  ],
+  "primaryType": "fire",
+  "abilities": [
+    "levitate",
+    "flamebody",
+    "drought",
+    "h:alienhunter"
+  ],
+  "basestats": {
+    "hp": 80,
+    "attack": 70,
+    "defence": 85,
+    "special_attack": 90,
+    "special_defence": 85,
+    "speed": 90
+  },
+  "catchRate": 3,
+  "maleRatio": -1.0,
+  "shoulderMountable": false,
+  "baseExperienceYield": 350,
+  "experienceGroup": "fluctuating",
+  "eggCycles": 20,
+  "eggGroup": [
+    "undiscovered"
+  ],
+  "behaviour": {
+    "fireImmune": true,
+    "herd": {
+      "maxsize": "1",
+      "toleratedLeaders": [
+        {
+          "pokemon": "bora",
+          "tier": 1
+        }
+      ]
+    },
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "0-6"
+    },
+    "combat": {
+      "willDefendSelf": true,
+      "willDefendOwner": true,
+      "willFlee": false
+    },
+    "moving": {
+      "fly": {
+        "canFly": true
+      },
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "avoidsLand": false
+      },
+      "swim": {
+        "swimSpeed": 0.1,
+        "canSwimInWater": false,
+        "canSwimInLava": true,
+        "canBreatheUnderlava": true,
+        "canBeatheUnderwater": false,
+        "canWalkOnLava": false
+      }
+    }
+  },
+  "drops": {
+    "amount": "1",
+    "entries": [
+      {
+        "item": "minecraft:blaze_powder",
+        "quantityRange": "1-4",
+        "percentage": 47
+      },
+      {
+        "item": "minecraft:fire_charge",
+        "quantityRange": "1-2",
+        "percentage": 53
+      }
+    ]
+  },
+  "moves": [
+    "15:weatherball",
+    "15:ember",
+    "15:bite",
+    "15:quickattack",
+    "15:nastyplot",
+    "25:solarbeam",
+    "25:shadowsneak",
+    "25:flamethrower",
+    "40:eruption",
+    "40:heatwave",
+    "40:brutalswing"
+  ],
+  "pokedex": [
+    "cobblemon.species.bora.desc1",
+    "cobblemon.species.bora.desc2"
+  ],
+  "evolutions": [],
+  "basescale": 1,
+  "hitbox": {
+    "width": 2.0,
+    "height": 1.5,
+    "fixed": false
+  },
+  "baseFriendship": 70,
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 1,
+    "special_attack": 4,
+    "special_defence": 1,
+    "speed": 3
+  },
+  "height": 5,
+  "weight": 125,
+  "aspects": [],
+  "cannotDynamax": false
+}

@@ -1,6 +1,17 @@
 {
   "item.cmpixies.dark_cat_eye": "Dark Cat Eye",
 
-  "itemgroup.cmpixies.cmp_items": "The Cobblemon Pixies Items"
+  "itemgroup.cmpixies.cmp_items": "Cobblecats: Ultra Items",
 
+
+  "cobblemon.ui.pokedex.region.cobblemonpixies": "Cobblecats",
+
+
+  "cobblemon.ability.alienhunter": "Alien Hunter",
+  "cobblemon.ability.alienhunter.desc": "Gain +1 ATK, and +2 SPD & DEF Against Alien Pokemon",
+  "cobblemon.battle.activate.alienhunter": "",
+
+  "cobblemon.species.bora.name": "Bora",
+  "cobblemon.species.bora.desc1": "Cosmic fire, brought to life!",
+  "cobblemon.species.bora.desc2": "This drake spirit commands flames that strike Aliens for extra damage!"
 }
